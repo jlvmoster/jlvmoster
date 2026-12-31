@@ -13,7 +13,7 @@
 
 ## Projects
 
-- [moster.dev](https://moster.dev/projects/moster-dev) — This site. Built on Bun, React, Tailwind v4, and hosted as a static SPA on Vercel.
+- [moster.dev](https://moster.dev/projects/moster-dev) — My personal website, built on Bun, React, Tailwind v4, and hosted as a static SPA on Vercel.
 - [LLM Wiki Harness](https://moster.dev/projects/llm-wiki-harness) — A personal knowledge base that agents compile as plain Markdown, with one owner per layer and a human gate on every learning.
 
 ## Writing
