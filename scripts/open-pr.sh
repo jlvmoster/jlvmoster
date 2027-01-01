@@ -57,7 +57,7 @@ fi
 key=$(mktemp)
 chmod 600 "$key"
 trap 'rm -f "$key"' EXIT
-printf %s "$MOSTER_DEV_PRIVATE_KEY_B64" | openssl base64 -d -A > "$key"
+printf '%s' "$MOSTER_DEV_PRIVATE_KEY_B64" | tr -d ' \r\n\t' | openssl base64 -d -A > "$key"
 if ! openssl rsa -check -noout -in "$key" >/dev/null 2>&1; then
   echo "error: MOSTER_DEV_PRIVATE_KEY_B64 is not a valid RSA private key" >&2
   exit 1

@@ -5,8 +5,10 @@ This repo uses GitHub Flow: branch from `master`, and open PRs into `master`.
 To open a PR, push your branch, then run:
 
 ```
-scripts/open-pr.sh <branch> master "<title>" "<body>"
+scripts/open-pr.sh <branch> master "<title>" [body]
 ```
+
+Every commit on the head branch must be signed and GitHub-verified, or the script exits.
 
 Don't use Cursor's create-PR action.
 
